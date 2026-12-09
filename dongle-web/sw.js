@@ -1,5 +1,5 @@
 // 동글일정 웹앱 오프라인 캐시. 화면(index.html)은 네트워크 우선, 해시가 붙은 파일은 캐시 우선.
-const CACHE = 'dongle-v1.4.0';
+const CACHE = 'dongle-v1.4.1';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
